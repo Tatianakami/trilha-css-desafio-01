@@ -1,22 +1,81 @@
-# Desafio 01: Criando sua primeira Landing Page com HTML e CSS
+# 🚀 Desafio 01 - Trilha CSS DIO: Minha Primeira Landing Page
 
-Bem vindo(a) ao primeiro desafio da Trilha de CSS da DIO! Nela, você vai construir sua primeira Landing Page com HTML e CSS, colocando em prática os fundamentos do CSS,
-as propriedades básicas da linguagem de estilização, além de trabalhar com as unidades de medidas relativas e absolutas que aprendemos ao longo da trilha.
+Este repositório faz parte do **Desafio de Projeto** do Bootcamp da [Digital Innovation One (DIO)](https://www.dio.me/).  
+O objetivo é aplicar na prática os conceitos aprendidos na **Trilha de CSS**, desenvolvendo do zero uma **Landing Page simples e responsiva** apenas com **HTML e CSS**.
 
-[Clique aqui](https://micheleambrosio.github.io/dio-trilha-css-desafio-01/) para acessar o resultado final da Landing Page criada a partir do desafio!
+---
 
-![image](https://user-images.githubusercontent.com/55519539/183538055-6cce606c-7d1d-4d15-a4be-ffeb5b37c956.png)
+## 📌 Sobre o Desafio
 
-Para você realizar o desafio, basta fazer um **fork** para o seu GitHub e começar a mexer no projeto.
-Dentro da pasta *main*, você vai encontrar todas as imagens e o arquivo HTML, contendo a estrutura básica da sua página, faltando apenas
-realizar a estilização da sua página. É necessário que você faça toda a parte responsável por interligar sua página HTML com suas folhas
-de estilo para que o resultado da estilização funcione.
+- Criar uma página estática a partir de um protótipo no **Figma**.  
+- Trabalhar com **propriedades básicas do CSS**.  
+- Aplicar **unidades de medida absolutas e relativas**.  
+- Conectar corretamente o arquivo HTML à folha de estilo CSS.  
+- Reforçar boas práticas de organização de código.  
 
-[Link do Figma](https://www.figma.com/file/3PiokoJj9IhGDnNiWAJbz7/DIO---Desafio-01?node-id=2%3A6) contendo o protótipo do desafio para
-que você possa se basear.
+Esse desafio marca o **primeiro passo prático da Trilha CSS**, colocando em prática o que foi aprendido durante o bootcamp. 🎯
 
-*Observações: para aplicar os textos em gradiente, utilize a propriedade CSS background-clip, porém, para funcionar em alguns navegadores,
-é necessário utilizar a propriedade -webkit-background-clip: text;*
+---
 
-Caso tenha alguma dúvida, ou queira comparar o resultado do desafio que você fez, nós temos o site finalizado na branch *final*. Basta alterar a branch do projeto
-utilizando o comando `git checkout final` no seu terminal.
+## 🔗 Deploy do Projeto
+
+👉 [Clique aqui para visualizar a Landing Page](https://tatianakami.github.io/trilha-css-desafio-01/)  
+
+
+---
+
+## 📁 Estrutura do projeto
+
+trilha-css-desafio-01/
+│
+├─ index.html # Página principal
+├─ assets/
+│ ├─ css/
+│ │ └─ style.css # Arquivo de estilos CSS
+│ └─ images/ # Imagens do projeto
+├─ README.md # Documentação do projeto
+
+
+---
+
+## 🖼 Imagens do projeto
+
+**Banner principal**
+
+![Banner](assets/images/logo.png)
+
+**Seção de módulos**
+
+![Módulos](assets/images/professional-challenges.png)
+
+---
+
+## 💻 Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- Responsividade com Media Queries
+- Flexbox para layout
+
+---
+
+## 🚀 Funcionalidades implementadas
+
+- Header com logotipo, título e botão de inscrição
+- Seções com conteúdo de módulos e informações institucionais
+- Layout responsivo para dispositivos móveis e desktops
+- Footer com logotipo da DIO e link externo
+- Estilização completa com CSS, incluindo cores, fontes, espaçamentos e hover em botões
+
+---
+
+## 📝 Como executar o projeto
+
+1. Faça **clone** ou **fork** do repositório:
+```bash
+git clone https://github.com/Tatianakami/trilha-css-desafio-01.git
+
+
+Entre na pasta do projeto:
+
+cd trilha-css-desafio-01
